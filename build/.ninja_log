@@ -1,8 +1,0 @@
-# ninja log v6
-1	14	8038022551017519	clean	156087f09a52df2c
-65	1542	8039206499736605	CMakeFiles/chessBoardGame.dir/src/DeckManager.cpp.obj	8114b668097ca219
-43	1479	8039206499522398	CMakeFiles/chessBoardGame.dir/main.cpp.obj	132970d04d7708e9
-59	1688	8039206499677076	CMakeFiles/chessBoardGame.dir/src/Chessboard.cpp.obj	9c28023803af20fd
-52	1650	8039206499610261	CMakeFiles/chessBoardGame.dir/src/AIPlayer.cpp.obj	3705a20628548b3a
-72	3490	8039206499808715	CMakeFiles/chessBoardGame.dir/src/GameEngine.cpp.obj	3b062cdd3ec067ff
-3490	3761	8039206533983238	chessBoardGame.exe	5c5d572b1f025b7a
