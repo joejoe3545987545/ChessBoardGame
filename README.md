@@ -2,11 +2,13 @@
 
 > 五子棋 × 卡牌。落子连成三连/四连就能抽卡，用卡牌改胜利条件、拆对方棋子、往棋盘上下毒。
 
-C++17 + SFML 3.0 · 1280×720 · 15×15 棋盘 · Windows / macOS
+C++17 + SFML 3.0 · 2560×1440 · 15×15 棋盘 · Windows / macOS
 
-<!-- 建议放：主菜单、对局中、拖卡到 CardReader 的动画、碎片消散瞬间 -->
-<!-- ![主菜单](docs/images/menu.png) -->
-<!-- ![对局](docs/images/battle.gif) -->
+<p align="center">
+  <img src="docs/images/menu.png" width="820" alt="主菜单：棋王回战">
+  <br>
+  <sub>主菜单 · 本地双人对战 / 人机对战 / 历史记录复盘</sub>
+</p>
 
 ## 玩法
 
